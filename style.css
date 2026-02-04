@@ -1,0 +1,12 @@
+.bookinfo{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.bookfav{
+    margin-right: 5px;
+}
+
+.book-container{
+    margin-bottom: 8px;
+}

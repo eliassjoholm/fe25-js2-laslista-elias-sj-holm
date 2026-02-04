@@ -1,0 +1,18 @@
+export class Book {
+    #id;
+    #title;
+    #author;
+    #favorite;
+
+    constructor(id, title, author, favorite) {
+        this.#id = id;
+        this.#title = title;
+        this.#author = author;
+        this.#favorite = favorite;
+    }
+
+    get id() { return this.#id; }
+    get title() { return this.#title; }
+    get author() { return this.#author; }
+    get favorite() { return this.#favorite; }
+}
